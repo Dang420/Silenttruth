@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Untitled Project</title><meta name="title" content="Untitled Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silent Truth | Professional Investigative Services</title>
+    <link rel="stylesheet" href="style.css">
+
+
+
+    <nav class="navbar">
+        <div class="logo">SILENT<span>TRUTH</span></div>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#signs">The Signs</a></li>
+            <li><button id="contactBtn" class="btn-primary">Secure Consultation</button></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Clarity in the <span class="highlight">Shadows</span>.</h1>
+            <p>Don't live with the weight of "What if?" Get the definitive evidence you need to move forward.</p>
+            <div class="cta-group">
+                <a href="#services" class="btn-secondary">Our Process</a>
+                <button class="btn-primary trigger-modal">Start Inquiry</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="signs" class="signs-section">
+        <h2>Patterns of Deception</h2>
+        <div class="tabs">
+            <button class="tab-link active" onclick="openTab(event, 'behavior')">Behavioral</button>
+            <button class="tab-link" onclick="openTab(event, 'digital')">Digital</button>
+            <button class="tab-link" onclick="openTab(event, 'financial')">Financial</button>
+        </div>
+
+        <div id="behavior" class="tab-content active">
+            <p>Sudden changes in grooming habits, "gaslighting" when questioned, or unexplained gaps in time.</p>
+        </div>
+        <div id="digital" class="tab-content">
+            <p>Multiple social media accounts, phone-shielding behavior, or clearing browser history daily.</p>
+        </div>
+        <div id="financial" class="tab-content">
+            <p>ATM withdrawals in unfamiliar areas or new credit card statements sent to a different address.</p>
+        </div>
+    </section>
+
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">×</span>
+            <h3>Discrete Contact Form</h3>
+            <p>All communications are encrypted.</p>
+            <form id="inquiryForm">
+                <input type="text" placeholder="Alias or Name" required="">
+                <input type="email" placeholder="Secure Email" required="">
+                <textarea placeholder="Briefly describe your situation..."></textarea>
+                <button type="submit" class="btn-primary">Send Securely</button>
+            </form>
+            <div id="formFeedback" class="hidden">Message sent. We will contact you via the secure channel provided.</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+
+<script src="./script.js"></script></body></html>
